@@ -2,6 +2,22 @@
 # Every entry is backed by a certificate or score report in docs/certifications
 # (private). Dates are taken from those documents. Do NOT add course
 # completions here — they belong in learning.yaml.
+- id: ccar-p
+  order: 0
+  code: CCAR-P
+  name: Claude Certified Architect – Professional
+  issuer: Anthropic
+  level: { en: Professional, es: Professional }
+  earned: '2026-11-24'
+  validUntil: '2027-11-24'
+  score: 817
+  maxScore: 1000
+  highlight: true
+  verifyUrl: https://www.credly.com/badges/02380f16-6d01-453b-916c-cfb0cbf2fb59
+  domain:
+    en: AI solution architecture, multi-agent systems & evaluation
+    es: Arquitectura de soluciones de IA, sistemas multiagente y evaluación
+
 - id: ccdv-f
   order: 1
   code: CCDV-F
